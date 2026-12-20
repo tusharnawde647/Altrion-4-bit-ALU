@@ -1,4 +1,5 @@
 # Altrion-4-bit-ALU
+
 winter cohort for building project
 Carry Propagation (4-Bit Ripple-Carry Adder)
 - Sequential chaining: Four 1-bit full_adder stages are wired in series so each stage's carry-out feeds the next stage's carry-in (cin → c0/c1 → c1/c2 → c2/c3 → final carry-out).
